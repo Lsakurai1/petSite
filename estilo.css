@@ -1,0 +1,276 @@
+/* ESTILO GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+  background-image: url("uploads/background2.jpg");
+  background-size: cover;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* CABEÇALHO */
+header {
+  background: linear-gradient(90deg, #003f7ee0, #003f7ee0);
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+header a {
+  display: inline-block;
+  margin-top: 8px;
+  background: #fff;
+  color: #003f7ee0;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+header a:hover {
+  background: #003f7ee0;
+  color: #fff;
+}
+
+/* FORMULÁRIOS */
+form {
+  background: #ffffff;
+  width: 90%;
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="number"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s;
+  font-size: 15px;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 4px rgba(30, 144, 255, 0.3);
+}
+
+form button {
+  width: 100%;
+  background: #003f7ee0;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #003f7ee0;
+}
+
+/* BOTÃO VOLTAR */
+.voltar {
+  background: white;
+  color: #003f7e;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.voltar:hover {
+  background: #003f7e;
+}
+
+/* PAINEL */
+main {
+  padding: 25px;
+  text-align: center;
+}
+
+main a.botao-novo {
+  display: inline-block;
+  background: #2ecc71;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s;
+  margin-bottom: 20px;
+}
+
+main a.botao-novo:hover {
+  background: #27ae60;
+}
+
+/* TABELA */
+table {
+  width: 95%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 15px;
+}
+
+th {
+  background: #003f7ee0;
+  color: white;
+  font-weight: 1000;
+}
+
+tr:hover {
+  background: #f5faff;
+}
+
+td img {
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+a[href*="editar"],
+a[href*="excluir"],
+a[href*="cadastrar"] {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+a[href*="editar"] {
+  background-color: #003f7e;
+}
+
+a[href*="excluir"] {
+  background-color: #e53935;
+}
+
+a[href*="editar"]:hover {
+  background-color: #003366;
+}
+
+a[href*="excluir"]:hover {
+  background-color: #c62828;
+}
+
+/* MENSAGENS */
+p {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+p[style*="color:red"] {
+  color: #c0392b;
+  background: #fdecea;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+p.sucesso {
+  color: #27ae60;
+  background: #eafaf1;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 20px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 10px;
+  }
+
+  form {
+    padding: 20px;
+  }
+}
+
+
+/* container do botão */
+.novo-produto-container {
+    display: flex;
+    justify-content: center;  /* centraliza no meio */
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    width: fit-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* botão de novo produto */
+.btn-novo {
+    text-decoration: none;
+    background-color: #003f7ee0;  /* cor quente e alegre */
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 12px 24px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-novo:hover {
+    background-color: #003f7e;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #ffb26b;
+}
